@@ -1,0 +1,49 @@
+{
+  "name": "@brightshot/mcp",
+  "version": "1.0.0",
+  "description": "Claude MCP server for Brightshot - AI-powered real estate photo enhancement",
+  "main": "dist/index.js",
+  "bin": {
+    "brightshot-mcp": "./dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrightShotApp/brightshot-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "brightshot",
+    "real-estate",
+    "ai",
+    "virtual-staging",
+    "photo-enhancement"
+  ],
+  "author": "Brightshot",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/BrightShotApp/brightshot-mcp/issues"
+  },
+  "homepage": "https://github.com/BrightShotApp/brightshot-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/**/*"
+  ]
+}
